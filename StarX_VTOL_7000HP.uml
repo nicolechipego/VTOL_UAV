@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="2.5" xmlns:xmi="http://www.omg.org/XMI" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML"
+ xmi:id="_8aba6703d06a4cb18e2c70" name="StarX_VTOL_7000HP">
+  <packagedElement xmi:type="uml:Package" xmi:id="_69c7ea678e354f2fbac1bf" name="OperationalAnalysis">
+    <packagedElement xmi:type="uml:Actor" xmi:id="_9f9a6da7dff3478a87ae2b" name="Operator"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_7075fc19c872422d9229e0" name="GCS Operator"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_5d3439c730254cd48ff85b" name="Mission Commander"/>
+    <packagedElement xmi:type="uml:Actor" xmi:id="_088b59ca4a114ee88efaf6" name="Emergency Services"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_6a61750c12744c3e928a4a" name="Perform Cargo Delivery"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_3526842ddea147949932a0" name="Provide Firefighting Support"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_c20fba3b06d8446a9ccdce" name="Conduct ISR Mission"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_180bff2654bb43d3838b79" name="Conduct Search and Rescue"/>
+    <packagedElement xmi:type="uml:UseCase" xmi:id="_29494a8c35b7436d80a2f6" name="Provide SATCOM Relay"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_5691f8f282a24b70b82963" name="Operator-Perform Cargo Delivery" memberEnd="_7df6d4c21c694a6790aeb7 _19eccc31d68d425b928759">
+      <ownedEnd xmi:id="_7df6d4c21c694a6790aeb7" type="_9f9a6da7dff3478a87ae2b" association="_5691f8f282a24b70b82963"/>
+      <ownedEnd xmi:id="_19eccc31d68d425b928759" type="_6a61750c12744c3e928a4a" association="_5691f8f282a24b70b82963"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_8cc9f5e100874e4bb3883c" name="Mission Commander-Perform Cargo Delivery" memberEnd="_e1642bb91512456f8fb63f _7cba21e8c4c8484f9c8d50">
+      <ownedEnd xmi:id="_e1642bb91512456f8fb63f" type="_5d3439c730254cd48ff85b" association="_8cc9f5e100874e4bb3883c"/>
+      <ownedEnd xmi:id="_7cba21e8c4c8484f9c8d50" type="_6a61750c12744c3e928a4a" association="_8cc9f5e100874e4bb3883c"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_ed48efc9d2e642d488c32c" name="Operator-Provide Firefighting Support" memberEnd="_7b3a591799bc4723bf89b2 _56086077da9c47c6a1a6bf">
+      <ownedEnd xmi:id="_7b3a591799bc4723bf89b2" type="_9f9a6da7dff3478a87ae2b" association="_ed48efc9d2e642d488c32c"/>
+      <ownedEnd xmi:id="_56086077da9c47c6a1a6bf" type="_3526842ddea147949932a0" association="_ed48efc9d2e642d488c32c"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_6b038ae805df416e85fe39" name="Emergency Services-Provide Firefighting Support" memberEnd="_6ba1080232024057b52977 _7042602622ad46a0b12974">
+      <ownedEnd xmi:id="_6ba1080232024057b52977" type="_088b59ca4a114ee88efaf6" association="_6b038ae805df416e85fe39"/>
+      <ownedEnd xmi:id="_7042602622ad46a0b12974" type="_3526842ddea147949932a0" association="_6b038ae805df416e85fe39"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_a125f1f430244c68a102c3" name="Operator-Conduct ISR Mission" memberEnd="_cb5f43d8d4a2408e8eb27c _9e107d8ca27d4521ae0623">
+      <ownedEnd xmi:id="_cb5f43d8d4a2408e8eb27c" type="_9f9a6da7dff3478a87ae2b" association="_a125f1f430244c68a102c3"/>
+      <ownedEnd xmi:id="_9e107d8ca27d4521ae0623" type="_c20fba3b06d8446a9ccdce" association="_a125f1f430244c68a102c3"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_f7572ef50cc44f45b3e103" name="Mission Commander-Conduct ISR Mission" memberEnd="_2d4f977919354b86aa06bb _09b710d89ca6415c96f4ba">
+      <ownedEnd xmi:id="_2d4f977919354b86aa06bb" type="_5d3439c730254cd48ff85b" association="_f7572ef50cc44f45b3e103"/>
+      <ownedEnd xmi:id="_09b710d89ca6415c96f4ba" type="_c20fba3b06d8446a9ccdce" association="_f7572ef50cc44f45b3e103"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_9d5e7cda899d43e18b97cd" name="Operator-Conduct Search and Rescue" memberEnd="_d2beb230b8aa4d88837029 _37a4bf50e73b4823975529">
+      <ownedEnd xmi:id="_d2beb230b8aa4d88837029" type="_9f9a6da7dff3478a87ae2b" association="_9d5e7cda899d43e18b97cd"/>
+      <ownedEnd xmi:id="_37a4bf50e73b4823975529" type="_180bff2654bb43d3838b79" association="_9d5e7cda899d43e18b97cd"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_e7ae172d0ef0411997c93b" name="Emergency Services-Conduct Search and Rescue" memberEnd="_0f4efcb9c7fb4063b09fcf _250946da02624741af3e5d">
+      <ownedEnd xmi:id="_0f4efcb9c7fb4063b09fcf" type="_088b59ca4a114ee88efaf6" association="_e7ae172d0ef0411997c93b"/>
+      <ownedEnd xmi:id="_250946da02624741af3e5d" type="_180bff2654bb43d3838b79" association="_e7ae172d0ef0411997c93b"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_92d3c59ac3c44d0fa03728" name="Operator-Provide SATCOM Relay" memberEnd="_4b31ab73598a4ee79d522e _60e4ee2a0e864fdf84d114">
+      <ownedEnd xmi:id="_4b31ab73598a4ee79d522e" type="_9f9a6da7dff3478a87ae2b" association="_92d3c59ac3c44d0fa03728"/>
+      <ownedEnd xmi:id="_60e4ee2a0e864fdf84d114" type="_29494a8c35b7436d80a2f6" association="_92d3c59ac3c44d0fa03728"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_98794273a0ed4918ad5f5f" name="GCS Operator-Provide SATCOM Relay" memberEnd="_c553d0d1015643359cc4c0 _8912a926d56e42cea7b187">
+      <ownedEnd xmi:id="_c553d0d1015643359cc4c0" type="_7075fc19c872422d9229e0" association="_98794273a0ed4918ad5f5f"/>
+      <ownedEnd xmi:id="_8912a926d56e42cea7b187" type="_29494a8c35b7436d80a2f6" association="_98794273a0ed4918ad5f5f"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_2baf01a2228241f29e9582" name="SystemStructure">
+    <packagedElement xmi:type="uml:Class" xmi:id="_87fa92ccc4e5434db522d2" name="StarX_VTOL_7000HP">
+      <ownedAttribute xmi:id="_b33397057e674f03a86348" name="airframe" type="_f23b8fcae04c420ea51a65" aggregation="composite"/>
+      <ownedAttribute xmi:id="_ad94b525e7a94318bfd45f" name="propulsionSystem" type="_54ff9acc919b435c935b5d" aggregation="composite"/>
+      <ownedAttribute xmi:id="_45db5651d5e74f6aabd418" name="hybridPowerSystem" type="_1376b1477dbd448dac989d" aggregation="composite"/>
+      <ownedAttribute xmi:id="_f2e943e53f034b8ba2f9e8" name="flightControlSystem" type="_b12cf2aa8a75454cb3dbc9" aggregation="composite"/>
+      <ownedAttribute xmi:id="_76f89635648742408118a4" name="payloadManagementSystem" type="_74b9f335377843b89e1711" aggregation="composite"/>
+      <ownedAttribute xmi:id="_7e1588946ec04e2d821a0c" name="communicationSystem" type="_2d0865ea23cc4a25bd2ddf" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_f23b8fcae04c420ea51a65" name="Airframe">
+      <ownedAttribute xmi:id="_a198228bcdc344df92d11d" name="airframeStructure" type="_42c11ae875b347e1beb207" aggregation="composite"/>
+      <ownedAttribute xmi:id="_19663198e3494baea57cce" name="landingGear" type="_a77344de10eb424aad7710" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_54ff9acc919b435c935b5d" name="PropulsionSystem">
+      <ownedAttribute xmi:id="_0cbd5429d34e4b30875146" name="rotorAssembly" type="_c8d6e4eb58bd4d508b3104" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1376b1477dbd448dac989d" name="HybridPowerSystem">
+      <ownedOperation xmi:id="_a2579beb8b2b4b8e9823d1" name="manageHybridPowertrain"/>
+      <ownedAttribute xmi:id="_4d4c7f0e6c9c435c8796bb" name="engine" type="_80ddc952097246669f1939" aggregation="composite"/>
+      <ownedAttribute xmi:id="_7825eac02b92477da0623c" name="generator" type="_7227ab10309d4ef487da7a" aggregation="composite"/>
+      <ownedAttribute xmi:id="_e52555b874894d8e924646" name="battery" type="_4358ccc344fe4c518ed3e0" aggregation="composite"/>
+      <ownedAttribute xmi:id="_81ee0253fc1340f6a5873b" name="fuelTank" type="_b9274d512f024199bf27c7" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_b12cf2aa8a75454cb3dbc9" name="FlightControlSystem">
+      <ownedOperation xmi:id="_146c64185a874c48892a66" name="controlLiftAndAttitude"/>
+      <ownedOperation xmi:id="_83455e5795a84c34b3cde1" name="computeRouteAndGuidance"/>
+      <ownedOperation xmi:id="_480195a00273402bab57a8" name="acquireNavigationState"/>
+      <ownedAttribute xmi:id="_9f32f1a1f2ba4d23bd935b" name="autopilot" type="_62c8b2eea59545028fd8f5" aggregation="composite"/>
+      <ownedAttribute xmi:id="_cc415d71ccf0483abfe4e1" name="gnssInsUnit" type="_3b3b314e66024167805cb4" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_74b9f335377843b89e1711" name="PayloadManagementSystem">
+      <ownedOperation xmi:id="_a5ddfb92649f40da887735" name="actuatePayloadReleaseSensor"/>
+      <ownedAttribute xmi:id="_fc53f7c7c8c84ef0a9d8f4" name="hardpoints" type="_afe548095b344f46a42b70" aggregation="composite"/>
+      <ownedAttribute xmi:id="_9a8fbcaf6abb45fb89f7c2" name="eoirGimbal" type="_7b58a02a8588468f92e9a4" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_2d0865ea23cc4a25bd2ddf" name="CommunicationSystem">
+      <ownedOperation xmi:id="_6d9cacd73fdc430ca3a315" name="maintainCommandTelemetryLink"/>
+      <ownedOperation xmi:id="_191a824ec5294bed9f8823" name="relaySATCOMTraffic"/>
+      <ownedAttribute xmi:id="_3d2cbe6fafe84f6b89a592" name="datalinkRadio" type="_7f39b13d18ff4ca497e789" aggregation="composite"/>
+      <ownedAttribute xmi:id="_80fe1e1672ae4a0fa0f2bc" name="satcomModule" type="_26059bcbcdab41d0a21c44" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_b9effdbc88d14f2cb08f8d" name="GroundControlStation">
+      <ownedOperation xmi:id="_a8f0075053a14ace88e6ac" name="provideMissionPlanningUI"/>
+      <ownedOperation xmi:id="_76fd6fd38b95411ba26cfa" name="displayTelemetry"/>
+      <ownedAttribute xmi:id="_8dff05ec1d7d4a71941c23" name="gcsHardware" type="_c3656a6e2bac485faaf6db" aggregation="composite"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_faf2ddc85f134c2ca238b8" name="AirGroundLink" memberEnd="_0953519f33c64ee8b9affb _20737ae17f2a413891c261">
+      <ownedEnd xmi:id="_0953519f33c64ee8b9affb" type="_87fa92ccc4e5434db522d2" association="_faf2ddc85f134c2ca238b8"/>
+      <ownedEnd xmi:id="_20737ae17f2a413891c261" type="_b9effdbc88d14f2cb08f8d" association="_faf2ddc85f134c2ca238b8"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_42c11ae875b347e1beb207" name="AirframeStructure">
+      <ownedOperation xmi:id="_30f1bc8886184d41986e11" name="bearStructuralLoads"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_a77344de10eb424aad7710" name="LandingGear">
+      <ownedOperation xmi:id="_55db4e79f8a745a59329bb" name="supportGroundContact"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_c8d6e4eb58bd4d508b3104" name="CoaxialRotorAssembly">
+      <ownedOperation xmi:id="_1c3b47cf82094582ae3d12" name="spinRotorsGenerateLift"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_80ddc952097246669f1939" name="LimbachEFIHFEEngine">
+      <ownedOperation xmi:id="_a09a2a083de84cdcb499ca" name="combustFuelGenerateShaftPower"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_7227ab10309d4ef487da7a" name="StarterGeneratorUnit">
+      <ownedOperation xmi:id="_82ce573c5d9f4938b8f7de" name="generateElectricalPower"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_4358ccc344fe4c518ed3e0" name="BatteryPack">
+      <ownedOperation xmi:id="_07eb97d8d9db40dbac03c4" name="storeBufferElectricalEnergy"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_b9274d512f024199bf27c7" name="FuelTank">
+      <ownedOperation xmi:id="_ff847b7627184e06b1d51b" name="storeFuel"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_62c8b2eea59545028fd8f5" name="AutopilotFlightController">
+      <ownedOperation xmi:id="_e2a3f637f9b84b508acc4a" name="executeFlightControlLaws"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_3b3b314e66024167805cb4" name="GNSSINSUnit">
+      <ownedOperation xmi:id="_71da4c301a094a10b19c24" name="determinePositionAttitude"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_afe548095b344f46a42b70" name="CargoHardpointsBay">
+      <ownedOperation xmi:id="_1cc6eb8bf62542e2a9aee0" name="releaseSecureCargo"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_7b58a02a8588468f92e9a4" name="EOIRGimbal">
+      <ownedOperation xmi:id="_1f45732b2ea54c11bffbad" name="captureEOIRImagery"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_7f39b13d18ff4ca497e789" name="DatalinkRadio">
+      <ownedOperation xmi:id="_12da7574bcd54c21a82581" name="transmitReceiveLOSTelemetry"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_26059bcbcdab41d0a21c44" name="SATCOMModule">
+      <ownedOperation xmi:id="_2c6ea2645d154e2088f491" name="transmitReceiveBLOSTraffic"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_c3656a6e2bac485faaf6db" name="GCS007GroundHardware">
+      <ownedOperation xmi:id="_5b452a3660ec47f9a3ec14" name="renderMissionUIControlInputs"/>
+    </packagedElement>
+  </packagedElement>
+</uml:Model>
